@@ -35,7 +35,7 @@ Je travaille actuellement sur un projet étudiant long de création de jeu séri
 
 | Projet | Description | Technos |
 |--------|-------------|---------|
-| [Projet_Inscryption]() | Projet étudiant : création d'une imitation simplifiée du jeu Inscryption en Java| Java |
+| [Projet_Inscryption](https://github.com/Oscaritocacarino/Projet_Inscryption) | Projet étudiant : création d'une imitation simplifiée du jeu Inscryption en Java| Java |
 | [Projet_Stargate](https://github.com/Oscaritocacarino/Projet_-Stargate) | Projet étudiant : création d'une application permettant de gérer des missions spaciales dans un univers fictif | C#, SQL |
 
 ---
